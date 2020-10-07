@@ -1,0 +1,1 @@
+In order to deconvolve transcriptome data with NMF, it is necessary to ensure the correct structure of the input data 
