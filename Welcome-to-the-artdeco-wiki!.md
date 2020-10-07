@@ -1,5 +1,3 @@
-Welcome to the artdeco wiki!
-
 ## artdeco R package
 
 An R package that determines the differentiation stage of pancreatic neuroendocrinal 
