@@ -1,5 +1,39 @@
-For the deconvolution of transcriptome data using MuSiC, the parameter deconvolution_algorihtm of the function Deconvolve_transcriptome() is set to "music".
+For the deconvolution of transcriptome data using MuSiC, the parameter `deconvolution_algorihtm` of the function `Deconvolve_transcriptome()` is set to `"music"`.
 
 For the example, the data set [GSE73338](https://github.com/RaikOtto/artdeco/wiki/Deconvolving-transcriptomes) is used.
+Please note the convention for `transcriptome_data` that the row names have to contain the gene names and the column names have to contain the sample names.  
 
-Please note the convention for transcriptome_data that the row names have to contain the gene names and the column names have to contain the sample names.
+Prior to applying the MuSiC algorithm to the `transcriptome data`, it is necessary to install both the [`MuSiC`](https://github.com/xuranw/MuSiC) package and the [`xbioc`](https://github.com/renozao/xbioc) package.
+
+```{r}
+# install devtools if necessary
+install.packages('devtools')
+
+# install the MuSiC package
+devtools::install_github('xuranw/MuSiC')
+
+# load
+library("MuSiC")
+
+# install the xbioc package
+install.packages("remotes")
+remotes::install_github("renozao/xbioc")
+
+# load
+library("xbioc")
+```
+Currently, it is advised, when deconvolving with the MuSiC algorithm, to not use more than two models (default are two models).
+
+```{r}
+deconvolution_results = Deconvolve_transcriptome(
+    transcriptome_data = transcriptome_data,
+    deconvolution_algorithm = "music"
+)
+# show results
+deconvolution_results[1:2,] 
+```
+
+#### References
+* _Bulk tissue cell type deconvolution with multi-subject single-cell expression reference_   
+  X. Wang, J. Park, K. Susztak, N.R. Zhang, M. Li  
+  Nature Communications. 2019 Jan 22 https://doi.org/10.1038/s41467-018-08023-x
