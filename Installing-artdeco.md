@@ -1,4 +1,3 @@
-## Installing artdeco
 
 Start an R session e.g. using RStudio
 
