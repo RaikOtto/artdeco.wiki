@@ -21,7 +21,7 @@ Note the convention for `transcriptome_data` that the row names have to contain 
 
 ## Deconvolution algorithms
 The artdeco R package offers three different algorithms to perform deconvolution of transcriptomic data: 
-1. Non-negative matrix factorization (NMF)
+1. Non-negative matrix factorization ([NMF](https://github.com/RaikOtto/artdeco/wiki/NMF-deconvolution))
 2. Multi-subject Single Cell deconvolution (MuSiC)
 3. Deconvolution of Bulk Sequencing Experiments using Single Cell Data (BSeq-sc)
 
