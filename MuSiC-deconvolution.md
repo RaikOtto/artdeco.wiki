@@ -3,7 +3,7 @@ For the deconvolution of transcriptome data using MuSiC, the parameter `deconvol
 For the example, the data set [GSE73338](https://github.com/RaikOtto/artdeco/wiki/Deconvolving-transcriptomes) is used.
 Please note the convention for `transcriptome_data` that the row names have to contain the gene names and the column names have to contain the sample names.  
 
-Prior to applying the MuSiC algorithm to the `transcriptome data`, it is necessary to install both the [`MuSiC`](https://github.com/xuranw/MuSiC) package and the [`xbioc`](https://github.com/renozao/xbioc) package.
+Prior to applying the MuSiC algorithm to the `transcriptome_data`, it is necessary to install both the [`MuSiC`](https://github.com/xuranw/MuSiC) package and the [`xbioc`](https://github.com/renozao/xbioc) package.
 
 ```{r}
 # install devtools if necessary
