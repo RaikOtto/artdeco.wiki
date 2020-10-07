@@ -17,6 +17,7 @@ library(bseqsc)
 ```
 2. Follow the [instructions](https://shenorrlab.github.io/bseqsc/vignettes/pages/installation.html) for detailed installation and download of the source code of `CIBERSORT`. It is obligated to obtain a permit for the download of the source code.
 
+#### Conduct the analysis
 ```{r}
 bseqsc_config('/path/to/downloaded/source/CIBERSORT.R')
 
