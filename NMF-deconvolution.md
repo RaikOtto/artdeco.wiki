@@ -2,6 +2,7 @@ For the deconvolution of transcriptome data using NMF, the parameter `deconvolut
 
 For the example, the data set [GSE73338](https://github.com/RaikOtto/artdeco/wiki/Deconvolving-transcriptomes) is used. Please note the convention for `transcriptome_data` that the row names have to contain the gene names and the column names have to contain the sample names.
 
+#### Conduct the analysis
 ```{r}
 deconvolution_results = Deconvolve_transcriptome(
     transcriptome_data = transcriptome_data,
