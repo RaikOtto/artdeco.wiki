@@ -1,5 +1,5 @@
 ## Download example data
-97 representative NEN samples are utilized for this wiki from the GSE733338 GSE package.   
+97 representative NEN samples are utilized for this wiki from the GSE73338 GSE package.   
 In the following, these will be analyzed by three different algorithms included in artdeco to demonstrate the utilization of artdeco.
 
 ```{r}
