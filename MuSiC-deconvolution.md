@@ -24,6 +24,7 @@ library("xbioc")
 ```
 Currently, it is advised, when deconvolving with the MuSiC algorithm, to not use more than two models (default are two models).
 
+#### Conduct the analysis
 ```{r}
 deconvolution_results = Deconvolve_transcriptome(
     transcriptome_data = transcriptome_data,
