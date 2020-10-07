@@ -22,8 +22,7 @@ e.g. "significant similarity (to this cell type)" or "no significant similarity 
 The percent value quantifies to what extend a given transcriptome can be reconstructed utilizing a given reference cell type   
 e.g. by the insulin producing 'beta' cell type as basis. The nu-SVM regression based similarity determination has the limitation   
 that the returned unit-less scalar is challenging to interpret: It is not clearly decidable whether a scalar indicates a high or   
-low similarity. Thus, artdeco interprets the returned scalar. Measurements may be calculated based on a trained model (absolute)    
-or relative to all analyzed within a given run (relative).  
+low similarity. Thus, artdeco interprets the returned scalar. Measurements may be calculated based on a trained model (absolute) or relative to all analyzed within a given run (relative).  
 The default 'absolute' mode interprets the returned scalar for a given sample relative to the maximal similarity measured for each   
 model subtype during training. I.e. the returned scalar is divided by the maximal similarity observed for training set samples.    
 E.g. when a scRNA beta cell received the similarity 5.7 to the beta set, than all subsequent beta similarities are divided by 5.7        
