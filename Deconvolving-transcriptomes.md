@@ -17,4 +17,11 @@ gene_names = featureData(gse73338$GSE73338_series_matrix.txt.gz)[[3]]
 rownames(transcriptome_data) = gene_names
 ```
 **Important**   
-Note the convention for `transcriptome_data` that the row names have to contain the gene names and the column names have to contain the sample names.
+Note the convention for `transcriptome_data` that the row names have to contain the gene names and the column names have to contain the sample names.  
+
+## Deconvolution algorithms
+The artdeco R package offers three different algorithms to perform deconvolution of transcriptomic data: 
+1. Non-negative matrix factorization (NMF)
+2. Multi-subject Single Cell deconvolution (MuSiC)
+3. Deconvolution of Bulk Sequencing Experiments using Single Cell Data (BSeq-sc)
+
