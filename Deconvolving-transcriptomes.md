@@ -1,5 +1,5 @@
 ## Download example data
-97 representative NEN samples are utilized for this wiki from the GSE73338 GSE package.   
+97 representative NEN samples are utilized for this wiki from the [GSE73338](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73338) GSE package.   
 In the following, these will be analyzed by three different algorithms included in artdeco to demonstrate the utilization of artdeco.
 
 ```{r}
@@ -25,3 +25,7 @@ The artdeco R package offers three different algorithms to perform deconvolution
 2. Multi-subject Single Cell deconvolution ([MuSiC](https://github.com/RaikOtto/artdeco/wiki/MuSiC-deconvolution))
 3. Deconvolution of Bulk Sequencing Experiments using Single Cell Data ([BSeq-sc](https://github.com/RaikOtto/artdeco/wiki/BSeqSC-deconvolution))
 
+#### References
+* _A Cross-Species Analysis in Pancreatic Neuroendocrine Tumors Reveals Molecular Subtypes with Distinctive Clinical, Metastatic, Developmental, and Metabolic Characteristics_   
+ Sadanandam A, Wullschleger S, Lyssiotis CA, Grötzinger C, Barbi S, Bersani S, Körner J, Wafy I, Mafficini A, Lawlor RT, Simbolo M, Asara JM, Bläker H, Cantley LC, Wiedenmann B, Scarpa A, Hanahan D.  
+ Cancer Discov. 2015 Dec 5 https://doi.org/10.1158/2159-8290.cd-15-0068
