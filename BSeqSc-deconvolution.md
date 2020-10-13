@@ -3,7 +3,7 @@ For the deconvolution of transcriptome data using BSeq-sc, the parameter `deconv
 For this sample analysis, the data set [GSE73338](https://github.com/RaikOtto/artdeco/wiki/Deconvolving-transcriptomes) is used.
 Please note the convention for `transcriptome_data` that the row names have to contain the gene names and the column names have to contain the sample names.  
 
-Prior to applying the `CIBERSORT` algorithm of the BSeq-sc package to the `transcriptome_data`, it is required to 
+Prior to applying the `CIBERSORT` algorithm of the BSeq-sc package to the `transcriptome_data`, it is necessary to 
 1. install the [`bseqsc`](https://github.com/shenorrLab/bseqsc) package
 ```{r}
 # install devtools if necessary
