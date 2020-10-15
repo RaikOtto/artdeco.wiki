@@ -1,3 +1,7 @@
+### Showing models
+
+
+### Removing models
 Removing models is fairly straight forward; list the models after specifying the Machine-Learning algorihm i.e. 'NMF' or 'bseqsc' etc..
 
 ```{r}
