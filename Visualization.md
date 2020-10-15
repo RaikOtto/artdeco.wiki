@@ -1,7 +1,7 @@
 ## Visualizing similarity predictions
-It is important to interpret the similarity predictions given the clustering of the data. In order to detect clusters, a correlation heatmap can be used along with an overlay of similarity predictions. The rational is, that samples that show a comparable differentiation state should cluster together, which is why a heatmap creator is included in the artdeco package and can be utilized as follows. First the analyzed transcriptome data is loaded and afterwards the similarity predictions from step one are being passed on to the visualization function.
+It is important to interpret the similarity predictions given the clustering of the data. In order to detect clusters, a correlation heatmap can be used along with an overlay of similarity predictions. The rational is, that samples that show a comparable differentiation state should cluster together, which is why a heatmap creator is included in the artdeco package and can be utilized as follows. First the analyzed [transcriptome data](https://github.com/RaikOtto/artdeco/wiki/Deconvolving-transcriptomes#data-preparations) is loaded and afterwards the similarity predictions from [step two](https://github.com/RaikOtto/artdeco/wiki/Deconvolving-transcriptomes#deconvolution-algorithms) are being passed on to the visualization function.
 
-### Default parameters
+### Parameters of the visualization functions
 
 ### Heatmap
 ```{r}
