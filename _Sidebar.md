@@ -1,3 +1,4 @@
+[Start](https://github.com/RaikOtto/artdeco/wiki)
 1. [Installing artdeco](https://github.com/RaikOtto/artdeco/wiki/Installing-artdeco)   
 2. [Deconvolving transcriptomes](https://github.com/RaikOtto/artdeco/wiki/Deconvolving-transcriptomes)   
     2.1 [NMF deconvolution](https://github.com/RaikOtto/artdeco/wiki/NMF-deconvolution)   
