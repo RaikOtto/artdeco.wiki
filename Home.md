@@ -15,4 +15,4 @@ neoplasia (PANnen) based on bulk RNA-seq or on mRNA array experiments of cancer-
 5. [Showing and removing models](https://github.com/RaikOtto/artdeco/wiki/Showing-and-removing-models) 
 
 ***
-Contact: [raik.otto@hu-berlin.de](raik.otto@hu-berlin.de)
+Contact: [raik.otto@hu-berlin.de](mailto:raik.otto@hu-berlin.de)
