@@ -22,5 +22,5 @@ add_deconvolution_training_model_NMF(
     parallel_processes = 1,
     nrun = 1
 )
-
+```
 Please note the convention for `transcriptome_data` that the row names have to contain the gene names and the column names have to contain the sample names.
