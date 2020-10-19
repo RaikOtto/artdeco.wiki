@@ -16,7 +16,7 @@ Prior to creating the PCA plot of the `transcriptome_data` and the `deconvolutio
 
 ```{r}
 # install devtools if necessary
-install.packages('devtools')
+install.packages("devtools")
 
 # install the ggbiplot package
 devtools::install_github("vqv/ggbiplot")
