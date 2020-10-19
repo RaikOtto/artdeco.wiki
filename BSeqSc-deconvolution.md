@@ -7,10 +7,10 @@ Prior to applying the `CIBERSORT` algorithm of the BSeq-sc package to the `trans
 1. install the [`bseqsc`](https://github.com/shenorrLab/bseqsc) package
 ```{r}
 # install devtools if necessary
-install.packages('devtools')
+install.packages("devtools")
 
 # install the bseqsc package
-devtools::install_github('shenorrlab/bseq-sc')
+devtools::install_github("shenorrlab/bseq-sc")
 
 # load
 library(bseqsc)
