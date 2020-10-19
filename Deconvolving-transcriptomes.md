@@ -25,9 +25,6 @@ The artdeco R package offers three different algorithms to perform deconvolution
 2. Multi-subject Single Cell deconvolution ([MuSiC](https://github.com/RaikOtto/artdeco/wiki/MuSiC-deconvolution))
 3. Deconvolution of Bulk Sequencing Experiments using Single Cell Data ([BSeq-sc](https://github.com/RaikOtto/artdeco/wiki/BSeqSC-deconvolution))
 
-* explaining default parameters
-
-
 #### References
 * _A Cross-Species Analysis in Pancreatic Neuroendocrine Tumors Reveals Molecular Subtypes with Distinctive Clinical, Metastatic, Developmental, and Metabolic Characteristics_   
  Sadanandam A, Wullschleger S, Lyssiotis CA, Grötzinger C, Barbi S, Bersani S, Körner J, Wafy I, Mafficini A, Lawlor RT, Simbolo M, Asara JM, Bläker H, Cantley LC, Wiedenmann B, Scarpa A, Hanahan D.  
