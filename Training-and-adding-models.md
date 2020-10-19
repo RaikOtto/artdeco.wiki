@@ -2,7 +2,9 @@ Adding a new model requires 1) training data and 2) a labeling vector of the tra
 There is a training function for each included algorithm (NMF, MuSiC, BSeq-sc):
 * `add_deconvolution_training_model_NMF`
 * `add_deconvolution_training_model_music`
-* `add_deconvolution_training_model_bseqsc`
+* `add_deconvolution_training_model_bseqsc`   
+
+Each training function has different parameters. Please see the manuals of the functions for more details.
 
 ```{r}
 data(Lawlor) # Data from Lawlor et al.
@@ -23,4 +25,4 @@ add_deconvolution_training_model_NMF(
     nrun = 1
 )
 ```
-Please note the convention for `transcriptome_data` that the row names have to contain the gene names and the column names have to contain the sample names.
+Please note the convention for `transcriptome_data` that the row names have to contain the gene names and the column names have to contain the sample names. The `subtype_vector` has to be a character vector.
