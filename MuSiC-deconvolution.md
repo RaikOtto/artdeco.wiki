@@ -7,10 +7,10 @@ Prior to applying the MuSiC algorithm to the `transcriptome_data`, it is necessa
 
 ```{r}
 # install devtools if necessary
-install.packages('devtools')
+install.packages("devtools")
 
 # install the MuSiC package
-devtools::install_github('xuranw/MuSiC')
+devtools::install_github("xuranw/MuSiC")
 
 # load
 library("MuSiC")
