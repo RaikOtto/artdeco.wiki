@@ -27,6 +27,12 @@ deconvolution_results = Deconvolve_transcriptome(
 )
 # show results
 deconvolution_results[1:2,] 
+#                                                model     alpha beta      gamma      delta      acinar
+#GSM1891230 Alpha_Beta_Gamma_Delta_Acinar_Ductal_Baron 0.5176146    0 0.02789945 0.00000000 0.000000000
+#GSM1891231 Alpha_Beta_Gamma_Delta_Acinar_Ductal_Baron 0.4755294    0 0.10611891 0.05184323 0.005968155
+#              ductal hisc Strength_subtype Subtype Sig_score P_value Correlation      RMSE
+#GSM1891230 0.4544859    0             51.8   alpha         0       0   0.2741096 0.9617919
+#GSM1891231 0.3605403    0             47.6   alpha         0       0   0.2139028 0.9803969
 ```
 
 #### References
