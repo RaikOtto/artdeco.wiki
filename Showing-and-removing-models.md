@@ -13,7 +13,7 @@ By specifying the name of the model it is possible to remove it using the follow
 * `remove_model` specifying the parameter `lib_name` with either `NMF`, `music`, `bseqsc` or `all`
 
 ### Example
-```{r}
+```R
 models = show_models_NMF()
 print(models)
 
