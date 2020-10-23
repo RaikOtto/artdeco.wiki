@@ -15,6 +15,15 @@ gse73338 = getGEO('GSE73338')
 transcriptome_data = exprs(gse73338$GSE73338_series_matrix.txt.gz)
 gene_names = featureData(gse73338$GSE73338_series_matrix.txt.gz)[[3]]
 rownames(transcriptome_data) = gene_names
+
+transcriptome_data_vign[1:5,1:5]
+#         GSM1891230 GSM1891231 GSM1891232 GSM1891233 GSM1891234
+#A2M        6.555212   8.030696   5.911490   6.361760   7.440313
+#NAT1       5.961274   5.694965   3.677564   5.687272   5.905263
+#NAT2       3.973642   2.779516   3.141906   3.078043   3.784603
+#SERPINA3   3.857924   5.965485   4.566858   3.461708   3.491046
+#AADAC      6.463794   4.596395   4.585160   4.994465   4.079553
+
 ```
 **Important**   
 Note the convention for `transcriptome_data` that the row names have to contain the gene names and the column names have to contain the sample names.  
