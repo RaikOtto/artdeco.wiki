@@ -5,7 +5,7 @@ Please note the convention for `transcriptome_data` that the row names have to c
 
 Prior to applying the MuSiC algorithm to the `transcriptome_data`, it is necessary to install both the [`MuSiC`](https://github.com/xuranw/MuSiC) package and the [`xbioc`](https://github.com/renozao/xbioc) package.
 
-```{r}
+```R
 # install devtools if necessary
 install.packages("devtools")
 
@@ -25,7 +25,7 @@ library("xbioc")
 Currently, it is advised, when deconvolving with the MuSiC algorithm, to not use more than two models (default are two models).
 
 #### Conduct the analysis
-```{r}
+```R
 deconvolution_results = Deconvolve_transcriptome(
     transcriptome_data = transcriptome_data,
     deconvolution_algorithm = "music"
