@@ -4,9 +4,7 @@ There is a training function for each included algorithm (NMF, MuSiC, BSeq-sc):
 * `add_deconvolution_training_model_music`
 * `add_deconvolution_training_model_bseqsc`   
 
-Each training function has different parameters. Please see the manuals of the functions for more details.    
-Training a model with the MuSiC or BSeq-sc algorithm requires loading the corresponding libraries first and (in case of BSeq-sc) configuring the `CIBERSORT` algorithm.   
-Please see the respective Wiki pages ([MuSiC](https://github.com/RaikOtto/artdeco/wiki/MuSiC-deconvolution) and [BSeq-sc](https://github.com/RaikOtto/artdeco/wiki/BSeqSC-deconvolution)) for more details.
+Each training function has different parameters. Please see the manuals of the functions for more details.
 
 ```{r}
 data(Lawlor) # Data from Lawlor et al.
