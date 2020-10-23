@@ -5,7 +5,7 @@ Please note the convention for `transcriptome_data` that the row names have to c
 
 Prior to applying the `CIBERSORT` algorithm of the BSeq-sc package to the `transcriptome_data`, it is necessary to 
 1. install the [`bseqsc`](https://github.com/shenorrLab/bseqsc) package
-```{r}
+```R
 # install devtools if necessary
 install.packages("devtools")
 
@@ -18,7 +18,7 @@ library("bseqsc")
 2. Follow the [instructions](https://shenorrlab.github.io/bseqsc/vignettes/pages/installation.html) for detailed installation and download of the source code of `CIBERSORT`. It is obligated to obtain a permit for the download of the source code.
 
 #### Conduct the analysis
-```{r}
+```R
 bseqsc_config('/path/to/downloaded/source/CIBERSORT.R')
 
 deconvolution_results = Deconvolve_transcriptome(
