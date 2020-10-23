@@ -1,7 +1,7 @@
 
 Start an R session e.g. using RStudio
 
-```{r}
+```R
 if (!requireNamespace("remotes", quietly=TRUE))
     install.packages("remotes")
 
