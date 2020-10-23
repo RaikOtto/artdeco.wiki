@@ -2,7 +2,7 @@
 97 representative NEN samples are utilized for this wiki example from the [GSE73338](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73338) GSE package.   
 In the following, these will be analyzed by three different algorithms included in artdeco to demonstrate the utilization of artdeco.
 
-```{r}
+```R
 if (!requireNamespace("BiocManager", quietly=TRUE))
     install.packages("BiocManager")
 
