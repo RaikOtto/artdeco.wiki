@@ -6,7 +6,7 @@ There is a training function for each included algorithm (NMF, MuSiC, BSeq-sc):
 
 Each training function has different parameters. Please see the manuals of the functions for more details.
 
-```{r}
+```R
 data(Lawlor) # Data from Lawlor et al.
 Lawlor[1:5,1:5] # training data
 data(meta_data)
