@@ -32,12 +32,12 @@ deconvolution_results = Deconvolve_transcriptome(
 )
 # show results
 deconvolution_results[1:2,] 
-#                                                                                                model alpha beta
-#GSM1891230 Alpha_Beta_Gamma_Delta_Acinar_Ductal_Baron|Alpha_Beta_Gamma_Delta_Acinar_Ductal_Hisc_Baron   3.1    0
-#GSM1891231 Alpha_Beta_Gamma_Delta_Acinar_Ductal_Baron|Alpha_Beta_Gamma_Delta_Acinar_Ductal_Hisc_Baron   1.8    0
-#           gamma delta acinar ductal hisc Strength_subtype Subtype
-#GSM1891230   2.2     0      0   94.7  0.3             94.7  ductal
-#GSM1891231   2.4     0      0   95.7  0.3             95.8  ductal
+#                                                                                                model
+#GSM1891230 Alpha_Beta_Gamma_Delta_Acinar_Ductal_Baron|Alpha_Beta_Gamma_Delta_Acinar_Ductal_Hisc_Baron
+#GSM1891231 Alpha_Beta_Gamma_Delta_Acinar_Ductal_Baron|Alpha_Beta_Gamma_Delta_Acinar_Ductal_Hisc_Baron
+#           alpha beta gamma delta acinar ductal hisc Strength_subtype Subtype
+#GSM1891230   3.1    0   2.2     0      0   94.7  0.3             94.7  ductal
+#GSM1891231   1.8    0   2.4     0      0   95.7  0.3             95.8  ductal
 ```
 
 #### References
