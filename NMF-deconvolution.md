@@ -3,13 +3,22 @@ For the deconvolution of transcriptome data using NMF, the parameter `deconvolut
 For this sample analysis, the data set [GSE73338](https://github.com/RaikOtto/artdeco/wiki/Deconvolving-transcriptomes) is used. Please note the convention for `transcriptome_data` that the row names have to contain the gene names and the column names have to contain the sample names.
 
 #### Conduct the analysis
-```{r}
+```R
 deconvolution_results = Deconvolve_transcriptome(
     transcriptome_data = transcriptome_data,
     deconvolution_algorithm = "nmf"
 )
 # show results
 deconvolution_results[1:2,]
+#                                                model     alpha      beta     gamma
+#GSM1891230 Alpha_Beta_Gamma_Delta_Acinar_Ductal_Baron 0.1542316 0.1689070 0.1563792
+#GSM1891231 Alpha_Beta_Gamma_Delta_Acinar_Ductal_Baron 0.1683431 0.1678068 0.1488444
+#               delta    acinar     ductal hisc Strength_subtype Subtype
+#GSM1891230 0.1154661 0.3469766 0.05803957    0             34.7  acinar
+#GSM1891231 0.1262634 0.3209754 0.06776705    0             32.1  acinar
+#                           score
+#GSM1891230 -1.49057807648983e+24
+#GSM1891231 -1.54824165261811e+24
 ```
 ### Explanation test run results
 
