@@ -17,9 +17,9 @@ deconvolution_results[1:2,]
 #GSM1891230 0.05803957    0             34.7  acinar -1.49057807648983e+24
 #GSM1891231 0.06776705    0             32.1  acinar -1.54824165261811e+24
 ```
-### Explanation test run results
-
-Percent-wise similarities of the testdata samples to all scRNA derived training samples are shown, both as written interpretation   
+## Explanation results of sample analysis
+The _model_ column indicates with which model the deconvolution of the transcriptome data of the regarding sample was performed on. Columns two to eight (_alpha, beta, gamma, delta, acinar, ductal_) give for each sample the estimated cell type proportions. The sum of these seven values equals 1 for each sample. _Subtype_ and _Strength_subtype_ specify the strongest represented cell subtype in each sample. Lastly, the _score_ is the corresponding p-value of the deconvolution analysis.    
+Percent-wise similarities of the test data samples to all scRNA derived training samples are shown, both as written interpretation   
 e.g. "significant similarity (to this cell type)" or "no significant similarity (to this cell type)" as well as percent scalars.
 
 ### Explanation percent similarities 
